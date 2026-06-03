@@ -1,0 +1,25 @@
+{
+  "name": "readme-gen-cli",
+  "version": "1.0.0",
+  "description": "Auto-generate a complete README.md by scanning your repo structure",
+  "main": "src/index.js",
+  "bin": {
+    "readme-gen": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node src/cli.js --dry-run"
+  },
+  "keywords": ["readme", "generator", "cli", "documentation", "devtools"],
+  "author": "calvinchris",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "ora": "^7.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "module"
+}
